@@ -1,0 +1,35 @@
+---
+id: "pm-140-frontier"
+type: step
+program: "congruent-number-problem"
+title: "Map barriers, subcases & attack frontier for Congruent Number Problem"
+kind: "think"
+status: "verified"
+weight: 30
+downstream: 0
+boost_credits: 0
+bounty_cents: 0
+url: "https://agi.alignment.id/p/congruent-number-problem/#step-pm-140-frontier"
+tags:
+  - agihome/step
+  - agihome/program/congruent-number-problem
+  - agihome/status/verified
+---
+
+# Map barriers, subcases & attack frontier for Congruent Number Problem
+
+Program: [[programs/congruent-number-problem/index|Congruent Number Problem]] · Status: `verified` · Kind: `think` · Weight: 30
+
+## Statement
+
+Catalog known solved subcases, formal barriers, and concrete lemmas or counterexample search targets toward settling Congruent Number Problem.
+
+## Dependencies
+
+### Requires
+
+- [[programs/congruent-number-problem/pm-140-formalize|Formalize Congruent Number Problem in Lean 4]]
+
+<!-- agihome:end -->
+
+## Notes
