@@ -27,6 +27,8 @@ Determine exactly which positive integers are congruent numbers, i.e. areas of r
 
 - [[programs/congruent-number-problem/pm-140-formalize|Formalize Congruent Number Problem in Lean 4]] `verified` · w20
 - [[programs/congruent-number-problem/pm-140-frontier|Map barriers, subcases & attack frontier for Congruent Number Problem]] `verified` · w30
+- [[programs/congruent-number-problem/frt_e0fd029167c5|Push the frontier: Congruent Number Problem]] `verified` · w60
+- [[programs/congruent-number-problem/task_4e17caabd9f5dbfa|Count the exact point orbits representing a congruent triangle]] `verified` · w10
 
 <!-- agihome:end -->
 
