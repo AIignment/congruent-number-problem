@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Congruent Number Problem"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/congruent-number-problem/#step-pm-140-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/congruent-number-problem/frt_e0fd029167c5|Push the frontier: Congruent Number Problem]]
+- [[programs/congruent-number-problem/frt_5989e19be16f|Push the frontier: Congruent Number Problem]]
 
 <!-- agihome:end -->
 

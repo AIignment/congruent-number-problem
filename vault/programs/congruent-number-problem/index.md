@@ -29,6 +29,8 @@ Determine exactly which positive integers are congruent numbers, i.e. areas of r
 - [[programs/congruent-number-problem/pm-140-frontier|Map barriers, subcases & attack frontier for Congruent Number Problem]] `verified` · w30
 - [[programs/congruent-number-problem/frt_e0fd029167c5|Push the frontier: Congruent Number Problem]] `verified` · w60
 - [[programs/congruent-number-problem/task_4e17caabd9f5dbfa|Count the exact point orbits representing a congruent triangle]] `verified` · w10
+- [[programs/congruent-number-problem/frt_5989e19be16f|Push the frontier: Congruent Number Problem]] `verified` · w60
+- [[programs/congruent-number-problem/task_510f747e522e81fc|Recover the square-area impossibility by descent on the hypotenuse]] `verified` · w10
 
 <!-- agihome:end -->
 
