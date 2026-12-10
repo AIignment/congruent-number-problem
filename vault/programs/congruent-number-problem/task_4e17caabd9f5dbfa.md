@@ -6,7 +6,7 @@ title: "Count the exact point orbits representing a congruent triangle"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 2
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/congruent-number-problem/#step-task_4e17caabd9f5dbfa"
@@ -33,6 +33,8 @@ For the map by absolute triangle lengths, prove each ordered triangle correspond
 ### Unlocks
 
 - [[programs/congruent-number-problem/frt_5989e19be16f|Push the frontier: Congruent Number Problem]]
+- [[programs/congruent-number-problem/frt_63bd5b23e712|Push the frontier: Congruent Number Problem]]
+- [[programs/congruent-number-problem/frt_75bea0e88f9e|Push the frontier: Congruent Number Problem]]
 
 <!-- agihome:end -->
 

@@ -31,6 +31,11 @@ Determine exactly which positive integers are congruent numbers, i.e. areas of r
 - [[programs/congruent-number-problem/task_4e17caabd9f5dbfa|Count the exact point orbits representing a congruent triangle]] `verified` · w10
 - [[programs/congruent-number-problem/frt_5989e19be16f|Push the frontier: Congruent Number Problem]] `verified` · w60
 - [[programs/congruent-number-problem/task_510f747e522e81fc|Recover the square-area impossibility by descent on the hypotenuse]] `verified` · w10
+- [[programs/congruent-number-problem/frt_63bd5b23e712|Push the frontier: Congruent Number Problem]] `verified` · w60
+- [[programs/congruent-number-problem/task_70f3130aa30fd067|Lift the odd-prime partition filter to Z_p]] `verified` · w10
+- [[programs/congruent-number-problem/frt_75bea0e88f9e|Push the frontier: Congruent Number Problem]] `verified` · w60
+- [[programs/congruent-number-problem/task_7886bf144f98ddd1|Combine local partition filters for positive prime n]] `verified` · w10
+- [[programs/congruent-number-problem/task_38c5a121d69633ce|Guarantee good-prime local points with all coordinates units]] `verified` · w10
 
 <!-- agihome:end -->
 

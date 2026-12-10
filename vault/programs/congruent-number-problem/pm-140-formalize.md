@@ -6,7 +6,7 @@ title: "Formalize Congruent Number Problem in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 5
+downstream: 10
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/congruent-number-problem/#step-pm-140-formalize"
@@ -31,6 +31,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Congrue
 - [[programs/congruent-number-problem/pm-140-frontier|Map barriers, subcases & attack frontier for Congruent Number Problem]]
 - [[programs/congruent-number-problem/frt_e0fd029167c5|Push the frontier: Congruent Number Problem]]
 - [[programs/congruent-number-problem/frt_5989e19be16f|Push the frontier: Congruent Number Problem]]
+- [[programs/congruent-number-problem/frt_63bd5b23e712|Push the frontier: Congruent Number Problem]]
+- [[programs/congruent-number-problem/frt_75bea0e88f9e|Push the frontier: Congruent Number Problem]]
 
 <!-- agihome:end -->
 
